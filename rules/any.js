@@ -12,6 +12,9 @@ export function AnyRule(properties) {
 
 AnyRule.RULE_NAME = "any";
 
+AnyRule.DESCRIPTION =
+  "An `any` rule verifies that at least one child rule in the `rules` property that matches the current context passes validation. Child rules are evaluated in order from the top; if any rule passes, the iteration terminates at that point.";
+
 AnyRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

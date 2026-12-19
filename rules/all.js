@@ -12,6 +12,9 @@ export function AllRule(properties) {
 
 AllRule.RULE_NAME = "all";
 
+AllRule.DESCRIPTION =
+  "An `all` rule verifies that all child rules in the `rules` property that match the current context pass validation. Child rules are evaluated in order from the top; if any rule fails, the iteration terminates at that point.";
+
 AllRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

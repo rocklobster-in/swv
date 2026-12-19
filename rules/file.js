@@ -14,6 +14,9 @@ export function FileRule(properties) {
 
 FileRule.RULE_NAME = "file";
 
+FileRule.DESCRIPTION =
+  "A `file` rule verifies that the field specified by the `field` property is empty or contains a file object value, and its file type matches one of the file types specified by the `accept` property.";
+
 FileRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

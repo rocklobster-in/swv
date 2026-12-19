@@ -14,6 +14,9 @@ export function MinFilesizeRule(properties) {
 
 MinFilesizeRule.RULE_NAME = "minfilesize";
 
+MinFilesizeRule.DESCRIPTION =
+  "A `minfilesize` rule verifies that the field specified by the `field` property is empty or contains a file object value, and if it's filled, the file size (in bytes) is not smaller than the size specified by the `threshold` property.";
+
 MinFilesizeRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

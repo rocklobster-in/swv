@@ -16,6 +16,9 @@ export function StepNumberRule(properties) {
 
 StepNumberRule.RULE_NAME = "stepnumber";
 
+StepNumberRule.DESCRIPTION =
+  "A `stepnumber` rule verifies that the field specified by the `field` property is empty or contains a numerical value that matches one of the allowed values calculated based on the `base` and `interval` properties. Specifically, when the field value equals the base value plus an integral multiple of the interval value, the rule is validated. Both the `base` and `interval` properties must have integer or floating-point values.";
+
 StepNumberRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

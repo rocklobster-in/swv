@@ -14,6 +14,9 @@ export function MinLengthRule(properties) {
 
 MinLengthRule.RULE_NAME = "minlength";
 
+MinLengthRule.DESCRIPTION =
+  "A `minlength` rule counts the characters (as UTF-16 code units) in the fields specified by the `field` property. It verifies that the total number of characters is zero or a number not smaller than the number specified by the `threshold` property.";
+
 MinLengthRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

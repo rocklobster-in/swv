@@ -14,6 +14,9 @@ export function MaxFilesizeRule(properties) {
 
 MaxFilesizeRule.RULE_NAME = "maxfilesize";
 
+MaxFilesizeRule.DESCRIPTION =
+  "A `maxfilesize` rule verifies that the field specified by the `field` property is empty or contains a file object value, and if it's filled, the file size (in bytes) is not larger than the size specified by the `threshold` property.";
+
 MaxFilesizeRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.
