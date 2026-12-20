@@ -21,7 +21,7 @@ import { RequiredFileRule } from "./requiredfile.js";
 import { StepNumberRule } from "./stepnumber.js";
 import { TelRule } from "./tel.js";
 import { TimeRule } from "./time.js";
-import { URLRule } from "./url.js";
+import { UrlRule } from "./url.js";
 
 export const rulesDictionary = new Map([
   ["all", AllRule],
@@ -47,5 +47,5 @@ export const rulesDictionary = new Map([
   ["stepnumber", StepNumberRule],
   ["tel", TelRule],
   ["time", TimeRule],
-  ["url", URLRule],
+  ["url", UrlRule],
 ]);

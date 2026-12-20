@@ -4,19 +4,19 @@ import { flatten } from "@rocklobsterinc/functions";
 import { AbstractRule } from "../abstract-rule.js";
 import { InvalidityException as Invalidity } from "../invalidity-exception.js";
 
-export function URLRule(properties) {
+export function UrlRule(properties) {
   AbstractRule.call(this);
 
   this.field = properties.field;
   this.error = properties.error;
 }
 
-URLRule.RULE_NAME = "url";
+UrlRule.RULE_NAME = "url";
 
-URLRule.DESCRIPTION =
+UrlRule.DESCRIPTION =
   "A `url` rule verifies that the field specified by the `field` property is empty or contains a valid URL (only 'http' and 'https' protocols are acceptable).";
 
-URLRule.prototype = {
+UrlRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.
    *
@@ -31,7 +31,7 @@ URLRule.prototype = {
     }
 
     for (const value of values) {
-      if (!URLRule.isUrl(value)) {
+      if (!UrlRule.isUrl(value)) {
         throw new Invalidity(this, { cause: value });
       }
     }
@@ -40,14 +40,14 @@ URLRule.prototype = {
   },
 };
 
-Object.setPrototypeOf(URLRule.prototype, AbstractRule.prototype);
+Object.setPrototypeOf(UrlRule.prototype, AbstractRule.prototype);
 
 /**
  * Returns true if the given string is a well-formed URL.
  *
  * @param {string} text - String to check.
  */
-URLRule.isUrl = (text) => {
+UrlRule.isUrl = (text) => {
   const allowedProtocols = ["http", "https"];
 
   try {
