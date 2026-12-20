@@ -20,9 +20,7 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": [
-          "rule"
-        ],
+        "required": ["rule"],
         "properties": {
           "rule": {
             "type": "string",
@@ -66,27 +64,18 @@
           "accept": {
             "type": "array",
             "items": {
-              "type": [
-                "number",
-                "string"
-              ]
+              "type": ["number", "string"]
             }
           },
           "base": {
-            "type": [
-              "number",
-              "string"
-            ]
+            "type": ["number", "string"]
           },
           "interval": {
             "type": "number",
             "minimum": 0
           },
           "threshold": {
-            "type": [
-              "number",
-              "string"
-            ]
+            "type": ["number", "string"]
           }
         }
       }
