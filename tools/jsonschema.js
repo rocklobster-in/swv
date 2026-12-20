@@ -1,6 +1,7 @@
 import { Vocabulary } from "../index.js";
 
 const schema = {
+  $id: `https://raw.githubusercontent.com/rocklobster-in/swv/refs/tags/${Vocabulary.VERSION}/schema.json`,
   $schema: "https://json-schema.org/draft/2020-12/schema",
   title: `SWV Core ${Vocabulary.VERSION}`,
   type: "object",
@@ -12,9 +13,16 @@ const schema = {
       type: "string",
     },
     rules: {
+      $dynamicRef: "#rules",
+    },
+  },
+  $defs: {
+    rules: {
+      $dynamicAnchor: "rules",
       type: "array",
       items: {
         type: "object",
+        required: ["rule"],
         properties: {
           rule: {
             type: "string",
@@ -30,21 +38,20 @@ const schema = {
           accept: {
             type: "array",
             items: {
-              type: "string",
+              type: ["number", "string"],
             },
           },
           base: {
-            type: "string",
+            type: ["number", "string"],
           },
           interval: {
             type: "number",
             minimum: 0,
           },
           threshold: {
-            type: "string",
+            type: ["number", "string"],
           },
         },
-        required: ["rule"],
       },
     },
   },

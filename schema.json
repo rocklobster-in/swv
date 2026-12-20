@@ -1,4 +1,5 @@
 {
+  "$id": "https://raw.githubusercontent.com/rocklobster-in/swv/refs/tags/2026-09-20/schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "SWV Core 2026-09-20",
   "type": "object",
@@ -10,9 +11,18 @@
       "type": "string"
     },
     "rules": {
+      "$dynamicRef": "#rules"
+    }
+  },
+  "$defs": {
+    "rules": {
+      "$dynamicAnchor": "rules",
       "type": "array",
       "items": {
         "type": "object",
+        "required": [
+          "rule"
+        ],
         "properties": {
           "rule": {
             "type": "string",
@@ -53,23 +63,29 @@
           "accept": {
             "type": "array",
             "items": {
-              "type": "string"
+              "type": [
+                "number",
+                "string"
+              ]
             }
           },
           "base": {
-            "type": "string"
+            "type": [
+              "number",
+              "string"
+            ]
           },
           "interval": {
             "type": "number",
             "minimum": 0
           },
           "threshold": {
-            "type": "string"
+            "type": [
+              "number",
+              "string"
+            ]
           }
-        },
-        "required": [
-          "rule"
-        ]
+        }
       }
     }
   }
