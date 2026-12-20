@@ -13,6 +13,9 @@ export function URLRule(properties) {
 
 URLRule.RULE_NAME = "url";
 
+URLRule.DESCRIPTION =
+  "A `url` rule verifies that the field specified by the `field` property is empty or contains a valid URL (only 'http' and 'https' protocols are acceptable).";
+
 URLRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

@@ -13,6 +13,9 @@ export function TelRule(properties) {
 
 TelRule.RULE_NAME = "tel";
 
+TelRule.DESCRIPTION =
+  "A `tel` rule verifies that the field specified by the `field` property is empty or contains a telephone number.";
+
 TelRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

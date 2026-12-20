@@ -15,6 +15,9 @@ export function MaxNumberRule(properties) {
 
 MaxNumberRule.RULE_NAME = "maxnumber";
 
+MaxNumberRule.DESCRIPTION =
+  "A `maxnumber` rule verifies that the field specified by the `field` property is empty or contains a numerical value that is not greater than the number specified by the `threshold` property.";
+
 MaxNumberRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

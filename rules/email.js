@@ -13,6 +13,9 @@ export function EmailRule(properties) {
 
 EmailRule.RULE_NAME = "email";
 
+EmailRule.DESCRIPTION =
+  "An `email` rule verifies that the field specified by the `field` property is empty or contains a valid email address.";
+
 EmailRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

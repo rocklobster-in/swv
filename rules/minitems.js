@@ -14,6 +14,9 @@ export function MinItemsRule(properties) {
 
 MinItemsRule.RULE_NAME = "minitems";
 
+MinItemsRule.DESCRIPTION =
+  "A `minitems` rule verifies that the number of selected fields (specified by the `field` property) is zero or a number not smaller than the number specified by the `threshold` property.";
+
 MinItemsRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

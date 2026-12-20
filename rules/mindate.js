@@ -15,6 +15,9 @@ export function MinDateRule(properties) {
 
 MinDateRule.RULE_NAME = "mindate";
 
+MinDateRule.DESCRIPTION =
+  "A `mindate` rule verifies that the field specified by the `field` property is empty or contains a date value that is not earlier than the date specified by the `threshold` property.";
+
 MinDateRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

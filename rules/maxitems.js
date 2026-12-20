@@ -14,6 +14,9 @@ export function MaxItemsRule(properties) {
 
 MaxItemsRule.RULE_NAME = "maxitems";
 
+MaxItemsRule.DESCRIPTION =
+  "A `maxitems` rule verifies that the number of selected fields (specified by the `field` property) is zero or a number not larger than the number specified by the `threshold` property.";
+
 MaxItemsRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

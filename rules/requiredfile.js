@@ -13,6 +13,9 @@ export function RequiredFileRule(properties) {
 
 RequiredFileRule.RULE_NAME = "requiredfile";
 
+RequiredFileRule.DESCRIPTION =
+  "A `requiredfile` rule verifies that the field specified by the `field` property has a file object value.";
+
 RequiredFileRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

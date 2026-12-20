@@ -6,7 +6,9 @@
   "main": "index.js",
   "scripts": {
     "test": "mocha --recursive --reporter list",
-    "format": "prettier . --write"
+    "format": "prettier . --write",
+    "build:readme": "node tools/readme.js > rules/README.md",
+    "build:schema": "node tools/jsonschema.js > schema.json"
   },
   "repository": {
     "type": "git",

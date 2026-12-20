@@ -13,6 +13,9 @@ export function NumberRule(properties) {
 
 NumberRule.RULE_NAME = "number";
 
+NumberRule.DESCRIPTION =
+  "A `number` rule verifies that the field specified by the `field` property is empty or contains a string value that represents a floating-point number.";
+
 NumberRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

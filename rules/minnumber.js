@@ -15,6 +15,9 @@ export function MinNumberRule(properties) {
 
 MinNumberRule.RULE_NAME = "minnumber";
 
+MinNumberRule.DESCRIPTION =
+  "A `minnumber` rule verifies that the field specified by the `field` property is empty or contains a numerical value that is not lower than the number specified by the `threshold` property.";
+
 MinNumberRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

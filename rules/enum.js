@@ -14,6 +14,9 @@ export function EnumRule(properties) {
 
 EnumRule.RULE_NAME = "enum";
 
+EnumRule.DESCRIPTION =
+  "An `enum` rule verifies that the field specified by the `field` property is empty or contains a string value that matches one of the values specified by the `accept` property.";
+
 EnumRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.

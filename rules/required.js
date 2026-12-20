@@ -13,6 +13,9 @@ export function RequiredRule(properties) {
 
 RequiredRule.RULE_NAME = "required";
 
+RequiredRule.DESCRIPTION =
+  "A `required` rule verifies that the field specified by the `field` property has a string value.";
+
 RequiredRule.prototype = {
   /**
    * Validates the form data according to the logic defined by the rule.
