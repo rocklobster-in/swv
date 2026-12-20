@@ -7,3 +7,11 @@ This is a JavaScript implementation of [Schema-Woven Validation (SWV)](https://c
 ```
 npm install @rocklobsterinc/swv
 ```
+
+## Vocabulary
+
+See [rules/README.md](/rules/README.md).
+
+## Meta-schema
+
+See [schema.json](/schema.json).
