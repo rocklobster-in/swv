@@ -28,6 +28,9 @@ const schema = {
             type: "string",
             enum: Array.from(Vocabulary.RULES.keys()),
           },
+          rules: {
+            $dynamicRef: "#rules",
+          },
           field: {
             type: "string",
             pattern: "^[A-Za-z][-A-Za-z0-9_:]*$",
