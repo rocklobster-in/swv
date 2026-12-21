@@ -1,7 +1,7 @@
 import { Vocabulary } from "../index.js";
 
 const schema = {
-  $id: `https://raw.githubusercontent.com/rocklobster-in/swv/refs/tags/${Vocabulary.VERSION}/schema.json`,
+  $id: Vocabulary.IDENTIFIER,
   $schema: "https://json-schema.org/draft/2020-12/schema",
   title: `SWV Core ${Vocabulary.VERSION}`,
   type: "object",
